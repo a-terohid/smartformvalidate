@@ -1,0 +1,22 @@
+export declare const productFields: {
+    productName: import("..").FieldSchema;
+    productSlug: import("..").FieldSchema;
+    sku: import("..").FieldSchema;
+    quantity: import("..").FieldSchema;
+    stockStatus: import("..").FieldSchema;
+    category: import("..").FieldSchema;
+    brand: import("..").FieldSchema;
+    color: import("..").FieldSchema;
+    size: import("..").FieldSchema;
+    weight: import("..").FieldSchema;
+    dimensions: import("..").FieldSchema;
+    warranty: import("..").FieldSchema;
+    manufacturingDate: import("..").FieldSchema;
+    expireDate: import("..").FieldSchema;
+    supplier: import("..").FieldSchema;
+    price: import("..").FieldSchema;
+    minOrder: import("..").FieldSchema;
+    maxOrder: import("..").FieldSchema;
+    shippingMethod: import("..").FieldSchema;
+    deliveryTime: import("..").FieldSchema;
+};

@@ -1,0 +1,22 @@
+export declare const marketingFields: {
+    leadSource: import("..").FieldSchema;
+    campaignId: import("..").FieldSchema;
+    funnelStage: import("..").FieldSchema;
+    satisfactionScore: import("..").FieldSchema;
+    preferredProducts: import("..").FieldSchema;
+    unsubscribe: import("..").FieldSchema;
+    emailOpenRate: import("..").FieldSchema;
+    emailClickRate: import("..").FieldSchema;
+    smsConsent: import("..").FieldSchema;
+    adGroup: import("..").FieldSchema;
+    referralCode: import("..").FieldSchema;
+    referralFrom: import("..").FieldSchema;
+    customerNote: import("..").FieldSchema;
+    ticketId: import("..").FieldSchema;
+    ticketPriority: import("..").FieldSchema;
+    ticketCategory: import("..").FieldSchema;
+    supportAgent: import("..").FieldSchema;
+    feedback: import("..").FieldSchema;
+    rating: import("..").FieldSchema;
+    reviewText: import("..").FieldSchema;
+};

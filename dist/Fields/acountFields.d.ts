@@ -1,0 +1,24 @@
+export declare const acountFields: {
+    username: import("..").FieldSchema;
+    password: import("..").FieldSchema;
+    passwordConfirm: import("..").FieldSchema;
+    oldPassword: import("..").FieldSchema;
+    newPassword: import("..").FieldSchema;
+    otp: import("..").FieldSchema;
+    rememberMe: import("..").FieldSchema;
+    profileImage: import("..").FieldSchema;
+    language: import("..").FieldSchema;
+    timezone: import("..").FieldSchema;
+    theme: import("..").FieldSchema;
+    role: import("..").FieldSchema;
+    permissions: import("..").FieldSchema;
+    isActive: import("..").FieldSchema;
+    createdAt: import("..").FieldSchema;
+    updatedAt: import("..").FieldSchema;
+    lastLogin: import("..").FieldSchema;
+    loginAttempts: import("..").FieldSchema;
+    accountStatus: import("..").FieldSchema;
+    authProvider: import("..").FieldSchema;
+    deviceId: import("..").FieldSchema;
+    sessionId: import("..").FieldSchema;
+};

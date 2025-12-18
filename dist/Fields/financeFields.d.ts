@@ -1,0 +1,24 @@
+export declare const financeFields: {
+    cardNumber: import("..").FieldSchema;
+    cvv: import("..").FieldSchema;
+    cardExpire: import("..").FieldSchema;
+    iban: import("..").FieldSchema;
+    bankName: import("..").FieldSchema;
+    transactionId: import("..").FieldSchema;
+    orderId: import("..").FieldSchema;
+    couponCode: import("..").FieldSchema;
+    discount: import("..").FieldSchema;
+    subtotal: import("..").FieldSchema;
+    tax: import("..").FieldSchema;
+    shippingCost: import("..").FieldSchema;
+    total: import("..").FieldSchema;
+    currency: import("..").FieldSchema;
+    paymentMethod: import("..").FieldSchema;
+    paymentStatus: import("..").FieldSchema;
+    refundReason: import("..").FieldSchema;
+    refundAmount: import("..").FieldSchema;
+    withdrawalAmount: import("..").FieldSchema;
+    depositAmount: import("..").FieldSchema;
+    cryptoWalletAddress: import("..").FieldSchema;
+    cryptoNetwork: import("..").FieldSchema;
+};

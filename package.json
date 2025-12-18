@@ -1,0 +1,21 @@
+{
+  "name": "smartformvalidate",
+  "version": "1.0.3",
+  "description": "Schema-based, extensible and configurable form validation engine",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "form",
+    "validation",
+    "typescript",
+    "schema",
+    "validator"
+  ],
+  "author": "Ali Terohid",
+  "license": "MIT"
+}

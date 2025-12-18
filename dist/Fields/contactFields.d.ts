@@ -1,0 +1,20 @@
+export declare const contactFields: {
+    email: import("..").FieldSchema;
+    secondaryEmail: import("..").FieldSchema;
+    phone: import("..").FieldSchema;
+    mobile: import("..").FieldSchema;
+    fax: import("..").FieldSchema;
+    emergencyPhone: import("..").FieldSchema;
+    telegramId: import("..").FieldSchema;
+    instagramId: import("..").FieldSchema;
+    twitterId: import("..").FieldSchema;
+    linkedinId: import("..").FieldSchema;
+    whatsapp: import("..").FieldSchema;
+    website: import("..").FieldSchema;
+    preferredContactMethod: import("..").FieldSchema;
+    contactTime: import("..").FieldSchema;
+    contactNote: import("..").FieldSchema;
+    workEmail: import("..").FieldSchema;
+    workPhone: import("..").FieldSchema;
+    personalPhone: import("..").FieldSchema;
+};

@@ -1,0 +1,22 @@
+export declare const businessFields: {
+    companyName: import("..").FieldSchema;
+    companyType: import("..").FieldSchema;
+    registrationNumber: import("..").FieldSchema;
+    economicCode: import("..").FieldSchema;
+    workforceCount: import("..").FieldSchema;
+    annualRevenue: import("..").FieldSchema;
+    industry: import("..").FieldSchema;
+    companyWebsite: import("..").FieldSchema;
+    companyEmail: import("..").FieldSchema;
+    companyPhone: import("..").FieldSchema;
+    companyAddress: import("..").FieldSchema;
+    branchCount: import("..").FieldSchema;
+    foundedYear: import("..").FieldSchema;
+    ceoName: import("..").FieldSchema;
+    shareholders: import("..").FieldSchema;
+    licenses: import("..").FieldSchema;
+    businessHours: import("..").FieldSchema;
+    contractStart: import("..").FieldSchema;
+    contractEnd: import("..").FieldSchema;
+    businessDescription: import("..").FieldSchema;
+};
